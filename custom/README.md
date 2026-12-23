@@ -35,9 +35,9 @@ cp .env.example .env
 ```bash
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python server.py --host 127.0.0.1 --port 8000
+.venv/bin/python server.py --host 127.0.0.1 --port 8080
 ```
-Инфраструктура для дедлайнов тоже работает на 8000 порту, поэтому аккуратно, если запускать это в 1 месте надо поменять порт для mcp
+Инфраструктура для дедлайнов работает на 8000 порту, поэтому аккуратно, если запускать это в 1 месте надо поменять порт для mcp
 
 ### Работа
 Запрос в режиме агента copilot внутри vs code
